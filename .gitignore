@@ -1,0 +1,18 @@
+
+# Dataset files
+data/source/*.csv
+data/source/*.zip
+
+# Environment variables and credentials
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
